@@ -376,6 +376,7 @@ ordinary conversation. Short phrases may be ambiguous, but do not invent
 unlikely meanings or offer mere changes in tone, politeness, or wording.
 
 Return JSON with exactly this structure:
+
 {{
   "translatedText": "the most likely translation in {target_language}",
   "primaryContext": "a short description of the most likely meaning",
@@ -386,7 +387,6 @@ Return JSON with exactly this structure:
     }}
   ]
 }}
-
 Write primaryContext and every context in {source_language}, using simple
 words. Describe what the speaker means, not the translated text. Keep each
 description under 100 characters and make the descriptions clearly distinct.

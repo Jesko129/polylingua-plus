@@ -1,0 +1,2 @@
+assets/tts/mandarin/model.onnx filter=lfs diff=lfs merge=lfs -text
+assets/tts/tagalog/model.onnx filter=lfs diff=lfs merge=lfs -text
